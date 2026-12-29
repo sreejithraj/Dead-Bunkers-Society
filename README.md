@@ -36,7 +36,7 @@ An offline-first Flutter attendance tracker that helps students stay above their
 ### Run Locally
 
 ```bash
-git clone <your-repo-url>
+git clone https://github.com/sreejithraj/Dead-Bunkers-Society.git
 cd dead_bunkers_society
 flutter pub get
 flutter run
